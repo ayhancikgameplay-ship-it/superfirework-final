@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "net.xiaoyu233.superfirework.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "client.ParticleManagerMixin"
+  ],
+  "mixins": [
+
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
